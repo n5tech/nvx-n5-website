@@ -6,7 +6,7 @@
 
 ## Homepage
 
-URL: https://n5corp.com/
+URL: https://n5corp.ai/
 
 ### Hero
 
@@ -107,7 +107,7 @@ Rumi turns system design into running systems.
 
 ## Legal
 
-URL: https://n5corp.com/legal
+URL: https://n5corp.ai/legal
 
 Legal & Privacy notice for N5 Technologies, Inc.
 
