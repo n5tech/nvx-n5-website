@@ -7,7 +7,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = path.join(ROOT, 'dist')
-const ORIGIN = 'https://n5corp.com'
+const ORIGIN = 'https://n5corp.ai'
 
 // Every route in App.jsx must be listed here, or it is served the homepage's HTML.
 const routes = [

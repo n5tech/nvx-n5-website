@@ -1,8 +1,8 @@
-# robots.txt for n5corp.com
+# robots.txt for n5corp.ai
 
 User-agent: *
 Allow: /
 
-Sitemap: https://n5corp.com/sitemap.xml
+Sitemap: https://n5corp.ai/sitemap.xml
 
-# LLM-friendly map: https://n5corp.com/llms.txt
+# LLM-friendly map: https://n5corp.ai/llms.txt
